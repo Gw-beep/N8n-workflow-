@@ -1,0 +1,20 @@
+(
+
+new file in your repo
+
+package.json
+
+use this same
+
+"name": "nan-on-render"
+
+"private": true
+
+"version": "1.0.0
+
+"engines" ("node":"18"},
+
+"scripts" ("start": "any start")
+
+"dependencies" ("B" 1.00")
+)
